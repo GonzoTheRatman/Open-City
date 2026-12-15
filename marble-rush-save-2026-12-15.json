@@ -1,0 +1,5246 @@
+{
+  "format": "marble-rush-save",
+  "version": 1,
+  "cup": {
+    "calendar": [
+      0,
+      4,
+      5,
+      1,
+      3,
+      7,
+      6,
+      2
+    ],
+    "champions": [
+      {
+        "manual": true,
+        "name": "Fr0stBT",
+        "colorName": "Frost",
+        "color": "#08c8e7",
+        "points": 55
+      },
+      {
+        "name": "Sunny",
+        "color": "#ffbf05",
+        "colorName": "Sunny",
+        "points": 69
+      },
+      {
+        "name": "Wonka®",
+        "color": "#9a4ff4",
+        "colorName": "Violet",
+        "points": 53
+      },
+      {
+        "name": "Malboro",
+        "color": "#fa3544",
+        "colorName": "Cherry",
+        "points": 60
+      },
+      {
+        "name": "Wonka® Jr",
+        "color": "#00bc88",
+        "colorName": "Mint",
+        "points": 50
+      },
+      {
+        "name": "North Korea",
+        "color": "#fa4dab",
+        "colorName": "Candy",
+        "points": 75,
+        "look": {
+          "wear": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "paint": "#fa4dab",
+          "labels": [
+            "Candy",
+            "Glass",
+            "Classic",
+            "None"
+          ]
+        }
+      },
+      {
+        "name": "한국 볼",
+        "color": "#fa4dab",
+        "colorName": "Candy",
+        "points": 57,
+        "look": {
+          "wear": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "paint": "#fa4dab",
+          "labels": [
+            "Candy",
+            "Glass",
+            "Classic",
+            "None"
+          ]
+        }
+      },
+      {
+        "name": "Sony",
+        "color": "#ffbf05",
+        "colorName": "Sunny",
+        "points": 56,
+        "look": {
+          "wear": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "paint": "#ffbf05",
+          "labels": [
+            "Sunny",
+            "Glass",
+            "Classic",
+            "None"
+          ]
+        }
+      },
+      {
+        "name": "Malboro",
+        "color": "#fa3544",
+        "colorName": "Cherry",
+        "points": 63,
+        "look": {
+          "wear": [
+            2,
+            0,
+            1,
+            0
+          ],
+          "paint": "#ef1515",
+          "labels": [
+            "Scarlet",
+            "Glass",
+            "Twin stripes",
+            "None"
+          ]
+        }
+      },
+      {
+        "name": "Fr0st",
+        "color": "#08c8e7",
+        "colorName": "Frost",
+        "points": 56,
+        "look": {
+          "wear": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "paint": "#08c8e7",
+          "labels": [
+            "Frost",
+            "Liquid metal",
+            "Classic",
+            "None"
+          ]
+        }
+      },
+      {
+        "name": "Amazon",
+        "color": "#ff7625",
+        "colorName": "Mango",
+        "look": {
+          "wear": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "paint": "#ff7625",
+          "labels": [
+            "Mango",
+            "Glass",
+            "Classic",
+            "Crystal orbit"
+          ]
+        },
+        "points": 60
+      },
+      {
+        "name": "한국 볼 & Sony",
+        "color": "#fa4dab",
+        "colorName": "Candy & Sunny",
+        "points": 93,
+        "members": [
+          {
+            "name": "한국 볼",
+            "color": "#fa4dab",
+            "colorName": "Candy",
+            "look": {
+              "wear": [
+                0,
+                3,
+                0,
+                0
+              ],
+              "paint": "#fa4dab",
+              "labels": [
+                "Candy",
+                "Liquid metal",
+                "Classic",
+                "None"
+              ]
+            }
+          },
+          {
+            "name": "Sony",
+            "color": "#ffbf05",
+            "colorName": "Sunny",
+            "look": {
+              "wear": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "paint": "#ffbf05",
+              "labels": [
+                "Sunny",
+                "Glass",
+                "Classic",
+                "None"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "한국 볼",
+        "color": "#fa4dab",
+        "colorName": "Candy",
+        "look": {
+          "wear": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "paint": "#fa4dab",
+          "labels": [
+            "Candy",
+            "Liquid metal",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 2,
+        "points": 51,
+        "grid": [
+          [
+            {
+              "name": "한국 볼",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Samsung",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  7,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Terrazzo",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Ferrari",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "McLaren",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ff7625",
+                "labels": [
+                  "Mango",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Culture Boat",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  6,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Constellation",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Wonka",
+        "color": "#9a4ff4",
+        "colorName": "Violet",
+        "look": {
+          "wear": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "paint": "#9a4ff4",
+          "labels": [
+            "Violet",
+            "Glass",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 2,
+        "points": 63,
+        "grid": [
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "McLaren",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ff7625",
+                "labels": [
+                  "Mango",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 3
+            }
+          ],
+          [
+            {
+              "name": "Ferrari",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Samsung",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  7,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Terrazzo",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "한국 볼",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Culture Boat",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  6,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Constellation",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "McLaren & FrostBT",
+        "color": "#ff7625",
+        "colorName": "Mango & Frost",
+        "members": [
+          {
+            "name": "McLaren",
+            "color": "#ff7625",
+            "colorName": "Mango",
+            "look": {
+              "wear": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "paint": "#ff7625",
+              "labels": [
+                "Mango",
+                "Glass",
+                "Classic",
+                "None"
+              ]
+            },
+            "p1": 2
+          },
+          {
+            "name": "FrostBT",
+            "color": "#08c8e7",
+            "colorName": "Frost",
+            "look": {
+              "wear": [
+                0,
+                3,
+                0,
+                0
+              ],
+              "paint": "#08c8e7",
+              "labels": [
+                "Frost",
+                "Liquid metal",
+                "Classic",
+                "None"
+              ]
+            },
+            "p1": 0
+          }
+        ],
+        "points": 101,
+        "p1": 2,
+        "grid": [
+          [
+            {
+              "name": "McLaren",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ff7625",
+                "labels": [
+                  "Mango",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            },
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "한국 볼",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            },
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 3
+            }
+          ],
+          [
+            {
+              "name": "Culture Boat",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  6,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Constellation",
+                  "None"
+                ]
+              },
+              "p1": 1
+            },
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Ferrari",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            },
+            {
+              "name": "Samsung",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  7,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Terrazzo",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "한국 볼",
+        "color": "#fa4dab",
+        "colorName": "Candy",
+        "look": {
+          "wear": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "paint": "#fa4dab",
+          "labels": [
+            "Candy",
+            "Liquid metal",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 1,
+        "points": 53,
+        "grid": [
+          [
+            {
+              "name": "한국 볼",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Coca Cola",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  0,
+                  8,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Glass",
+                  "Coca-Cola",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Pepsi",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "McLaren",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ff7625",
+                "labels": [
+                  "Mango",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Culture Boat",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  6,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Constellation",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Wonka",
+        "color": "#9a4ff4",
+        "colorName": "Violet",
+        "look": {
+          "wear": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "paint": "#9a4ff4",
+          "labels": [
+            "Violet",
+            "Glass",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 2,
+        "points": 62,
+        "grid": [
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "أموال النفط",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  0,
+                  8,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Glass",
+                  "Coca-Cola",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "McLaren&Dom",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ff7625",
+                "labels": [
+                  "Mango",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Culture Boat",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  6,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Constellation",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "한국 볼",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "H2O",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "FrostBT",
+        "color": "#08c8e7",
+        "colorName": "Frost",
+        "look": {
+          "wear": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "paint": "#08c8e7",
+          "labels": [
+            "Frost",
+            "Liquid metal",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 2,
+        "points": 54,
+        "grid": [
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "한국 볼",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "أموال النفط",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  0,
+                  8,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Glass",
+                  "Coca-Cola",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "The French",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Dom Racing",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ff7625",
+                "labels": [
+                  "Mango",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Culture Boat",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  6,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Constellation",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "한국 볼",
+        "color": "#fa4dab",
+        "colorName": "Candy",
+        "look": {
+          "wear": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "paint": "#fa4dab",
+          "labels": [
+            "Candy",
+            "Liquid metal",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 3,
+        "points": 67,
+        "grid": [
+          [
+            {
+              "name": "한국 볼",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 3
+            }
+          ],
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "أموال النفط",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  0,
+                  8,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Glass",
+                  "Coca-Cola",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Domo Racing",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  6,
+                  1,
+                  0,
+                  0
+                ],
+                "paint": "#ffb56a",
+                "labels": [
+                  "Papaya",
+                  "Satin",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Pepsi Co. & Wonka",
+        "color": "#2873ff",
+        "colorName": "Azure & Violet",
+        "members": [
+          {
+            "name": "Pepsi Co.",
+            "color": "#2873ff",
+            "colorName": "Azure",
+            "look": {
+              "wear": [
+                2,
+                3,
+                9,
+                0
+              ],
+              "paint": "#1935fa",
+              "labels": [
+                "Sapphire",
+                "Liquid metal",
+                "Pepsi",
+                "None"
+              ]
+            },
+            "p1": 1
+          },
+          {
+            "name": "Wonka",
+            "color": "#9a4ff4",
+            "colorName": "Violet",
+            "look": {
+              "wear": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "paint": "#9a4ff4",
+              "labels": [
+                "Violet",
+                "Glass",
+                "Classic",
+                "None"
+              ]
+            },
+            "p1": 2
+          }
+        ],
+        "points": 105,
+        "p1": 3,
+        "grid": [
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 1
+            },
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Domo Racing",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  6,
+                  1,
+                  0,
+                  0
+                ],
+                "paint": "#ffb56a",
+                "labels": [
+                  "Papaya",
+                  "Satin",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            },
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            },
+            {
+              "name": "أموال النفط",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  0,
+                  8,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Glass",
+                  "Coca-Cola",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "한국 볼",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            },
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Aston Martin",
+        "color": "#00bc88",
+        "colorName": "Mint",
+        "look": {
+          "wear": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "paint": "#174a34",
+          "labels": [
+            "Pine",
+            "Glass",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 2,
+        "points": 59,
+        "grid": [
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Gay Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "한국 볼",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Malboro",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  5,
+                  1,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Iridescent",
+                  "Twin stripes",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Domo Racing",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  1,
+                  3,
+                  2,
+                  0
+                ],
+                "paint": "#da5509",
+                "labels": [
+                  "Ember",
+                  "Liquid metal",
+                  "Checkered",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Sony",
+        "color": "#ffbf05",
+        "colorName": "Sunny",
+        "look": {
+          "wear": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "paint": "#ffbf05",
+          "labels": [
+            "Sunny",
+            "Glass",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 3,
+        "points": 58,
+        "grid": [
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 3
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Dom RT",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  1,
+                  3,
+                  2,
+                  0
+                ],
+                "paint": "#da5509",
+                "labels": [
+                  "Ember",
+                  "Liquid metal",
+                  "Checkered",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "한국 볼",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Malboro",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  5,
+                  1,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Iridescent",
+                  "Twin stripes",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Wonka",
+        "color": "#9a4ff4",
+        "colorName": "Violet",
+        "look": {
+          "wear": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "paint": "#9a4ff4",
+          "labels": [
+            "Violet",
+            "Glass",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 2,
+        "points": 62,
+        "grid": [
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "한국 볼",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Malboro",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  5,
+                  1,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Iridescent",
+                  "Twin stripes",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Dom RT",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  1,
+                  3,
+                  2,
+                  0
+                ],
+                "paint": "#da5509",
+                "labels": [
+                  "Ember",
+                  "Liquid metal",
+                  "Checkered",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Dom RT",
+        "color": "#ff7625",
+        "colorName": "Mango",
+        "look": {
+          "wear": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "paint": "#da5509",
+          "labels": [
+            "Ember",
+            "Liquid metal",
+            "Checkered",
+            "None"
+          ]
+        },
+        "p1": 2,
+        "points": 56,
+        "grid": [
+          [
+            {
+              "name": "Dom RT",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  1,
+                  3,
+                  2,
+                  0
+                ],
+                "paint": "#da5509",
+                "labels": [
+                  "Ember",
+                  "Liquid metal",
+                  "Checkered",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Malboro",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  5,
+                  1,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Iridescent",
+                  "Twin stripes",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "한국 볼",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Lee",
+        "color": "#fa4dab",
+        "colorName": "Candy",
+        "look": {
+          "wear": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "paint": "#fa4dab",
+          "labels": [
+            "Candy",
+            "Liquid metal",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 2,
+        "points": 55,
+        "grid": [
+          [
+            {
+              "name": "Lee",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Malboro",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  5,
+                  1,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Iridescent",
+                  "Twin stripes",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Dom RT",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  1,
+                  3,
+                  2,
+                  0
+                ],
+                "paint": "#da5509",
+                "labels": [
+                  "Ember",
+                  "Liquid metal",
+                  "Checkered",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Wonka",
+        "color": "#9a4ff4",
+        "colorName": "Violet",
+        "look": {
+          "wear": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "paint": "#9a4ff4",
+          "labels": [
+            "Violet",
+            "Glass",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 3,
+        "points": 57,
+        "grid": [
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 3
+            }
+          ],
+          [
+            {
+              "name": "Lee",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Dom RT",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  1,
+                  3,
+                  2,
+                  0
+                ],
+                "paint": "#da5509",
+                "labels": [
+                  "Ember",
+                  "Liquid metal",
+                  "Checkered",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Malboro",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  5,
+                  1,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Iridescent",
+                  "Twin stripes",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Sony",
+        "color": "#ffbf05",
+        "colorName": "Sunny",
+        "look": {
+          "wear": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "paint": "#ffbf05",
+          "labels": [
+            "Sunny",
+            "Glass",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 3,
+        "points": 53,
+        "grid": [
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 3
+            }
+          ],
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Malboro",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  5,
+                  1,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Iridescent",
+                  "Twin stripes",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Snow",
+              "color": "#f4f4f0",
+              "colorName": "Snow",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#f4f4f0",
+                "labels": [
+                  "Snow",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Dom RT",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  1,
+                  3,
+                  2,
+                  0
+                ],
+                "paint": "#da5509",
+                "labels": [
+                  "Ember",
+                  "Liquid metal",
+                  "Checkered",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Coal",
+              "color": "#24262c",
+              "colorName": "Coal",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#24262c",
+                "labels": [
+                  "Coal",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Lee",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Snow",
+        "color": "#f4f4f0",
+        "colorName": "Snow",
+        "look": {
+          "wear": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "paint": "#f4f4f0",
+          "labels": [
+            "Snow",
+            "Glass",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 0,
+        "points": 49,
+        "grid": [
+          [
+            {
+              "name": "Snow",
+              "color": "#f4f4f0",
+              "colorName": "Snow",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#f4f4f0",
+                "labels": [
+                  "Snow",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Malboro",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  5,
+                  1,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Iridescent",
+                  "Twin stripes",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Amazon",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  1,
+                  3,
+                  2,
+                  0
+                ],
+                "paint": "#da5509",
+                "labels": [
+                  "Ember",
+                  "Liquid metal",
+                  "Checkered",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Haribo",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  7,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Terrazzo",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Matte Black",
+              "color": "#24262c",
+              "colorName": "Coal",
+              "look": {
+                "wear": [
+                  4,
+                  1,
+                  0,
+                  0
+                ],
+                "paint": "#211a2d",
+                "labels": [
+                  "Obsidian",
+                  "Satin",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "FrostBT",
+        "color": "#08c8e7",
+        "colorName": "Frost",
+        "look": {
+          "wear": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "paint": "#08c8e7",
+          "labels": [
+            "Frost",
+            "Liquid metal",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 3,
+        "points": 53,
+        "grid": [
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 3
+            }
+          ],
+          [
+            {
+              "name": "Amazon",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  1,
+                  3,
+                  2,
+                  0
+                ],
+                "paint": "#da5509",
+                "labels": [
+                  "Ember",
+                  "Liquid metal",
+                  "Checkered",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Malboro",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  5,
+                  1,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Iridescent",
+                  "Twin stripes",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Snow",
+              "color": "#f4f4f0",
+              "colorName": "Snow",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#f4f4f0",
+                "labels": [
+                  "Snow",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Matte Black",
+              "color": "#24262c",
+              "colorName": "Coal",
+              "look": {
+                "wear": [
+                  4,
+                  1,
+                  0,
+                  0
+                ],
+                "paint": "#211a2d",
+                "labels": [
+                  "Obsidian",
+                  "Satin",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Kool Aid",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  7,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Liquid metal",
+                  "Terrazzo",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "FrostBT",
+        "color": "#08c8e7",
+        "colorName": "Frost",
+        "look": {
+          "wear": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "paint": "#08c8e7",
+          "labels": [
+            "Frost",
+            "Liquid metal",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 3,
+        "points": 50,
+        "grid": [
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 3
+            }
+          ],
+          [
+            {
+              "name": "Pink",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Satin",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 2
+            }
+          ],
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Snow",
+              "color": "#f4f4f0",
+              "colorName": "Snow",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#f4f4f0",
+                "labels": [
+                  "Snow",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Malboro",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  5,
+                  1,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Iridescent",
+                  "Twin stripes",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Amazon",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  1,
+                  3,
+                  2,
+                  0
+                ],
+                "paint": "#da5509",
+                "labels": [
+                  "Ember",
+                  "Liquid metal",
+                  "Checkered",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Matte Black",
+              "color": "#24262c",
+              "colorName": "Coal",
+              "look": {
+                "wear": [
+                  4,
+                  1,
+                  0,
+                  0
+                ],
+                "paint": "#211a2d",
+                "labels": [
+                  "Obsidian",
+                  "Satin",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Malboro",
+        "color": "#fa3544",
+        "colorName": "Cherry",
+        "look": {
+          "wear": [
+            2,
+            5,
+            1,
+            0
+          ],
+          "paint": "#ef1515",
+          "labels": [
+            "Scarlet",
+            "Iridescent",
+            "Twin stripes",
+            "None"
+          ]
+        },
+        "p1": 0,
+        "points": 56,
+        "grid": [
+          [
+            {
+              "name": "Malboro",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  5,
+                  1,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Iridescent",
+                  "Twin stripes",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Gay Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Pink",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Satin",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "iSnow",
+              "color": "#f4f4f0",
+              "colorName": "Snow",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#f4f4f0",
+                "labels": [
+                  "Snow",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Amazon",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  1,
+                  3,
+                  2,
+                  0
+                ],
+                "paint": "#da5509",
+                "labels": [
+                  "Ember",
+                  "Liquid metal",
+                  "Checkered",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Matte Black",
+              "color": "#24262c",
+              "colorName": "Coal",
+              "look": {
+                "wear": [
+                  4,
+                  1,
+                  0,
+                  0
+                ],
+                "paint": "#211a2d",
+                "labels": [
+                  "Obsidian",
+                  "Satin",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      },
+      {
+        "name": "Sony",
+        "color": "#ffbf05",
+        "colorName": "Sunny",
+        "look": {
+          "wear": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "paint": "#ffbf05",
+          "labels": [
+            "Sunny",
+            "Glass",
+            "Classic",
+            "None"
+          ]
+        },
+        "p1": 3,
+        "points": 59,
+        "grid": [
+          [
+            {
+              "name": "Sony",
+              "color": "#ffbf05",
+              "colorName": "Sunny",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#ffbf05",
+                "labels": [
+                  "Sunny",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 3
+            }
+          ],
+          [
+            {
+              "name": "Pepsi Co.",
+              "color": "#2873ff",
+              "colorName": "Azure",
+              "look": {
+                "wear": [
+                  2,
+                  3,
+                  9,
+                  0
+                ],
+                "paint": "#1935fa",
+                "labels": [
+                  "Sapphire",
+                  "Liquid metal",
+                  "Pepsi",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Pink",
+              "color": "#fa4dab",
+              "colorName": "Candy",
+              "look": {
+                "wear": [
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                "paint": "#fa4dab",
+                "labels": [
+                  "Candy",
+                  "Satin",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Malboro",
+              "color": "#fa3544",
+              "colorName": "Cherry",
+              "look": {
+                "wear": [
+                  2,
+                  5,
+                  1,
+                  0
+                ],
+                "paint": "#ef1515",
+                "labels": [
+                  "Scarlet",
+                  "Iridescent",
+                  "Twin stripes",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Amazon",
+              "color": "#ff7625",
+              "colorName": "Mango",
+              "look": {
+                "wear": [
+                  1,
+                  0,
+                  0,
+                  3
+                ],
+                "paint": "#da5509",
+                "labels": [
+                  "Ember",
+                  "Glass",
+                  "Classic",
+                  "Crystal orbit"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "FrostBT",
+              "color": "#08c8e7",
+              "colorName": "Frost",
+              "look": {
+                "wear": [
+                  0,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#08c8e7",
+                "labels": [
+                  "Frost",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 1
+            }
+          ],
+          [
+            {
+              "name": "Matte Black",
+              "color": "#24262c",
+              "colorName": "Coal",
+              "look": {
+                "wear": [
+                  4,
+                  1,
+                  0,
+                  0
+                ],
+                "paint": "#211a2d",
+                "labels": [
+                  "Obsidian",
+                  "Satin",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Wonka",
+              "color": "#9a4ff4",
+              "colorName": "Violet",
+              "look": {
+                "wear": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#9a4ff4",
+                "labels": [
+                  "Violet",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Snow",
+              "color": "#f4f4f0",
+              "colorName": "Snow",
+              "look": {
+                "wear": [
+                  1,
+                  3,
+                  0,
+                  0
+                ],
+                "paint": "#fffef7",
+                "labels": [
+                  "Porcelain",
+                  "Liquid metal",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ],
+          [
+            {
+              "name": "Aston Martin",
+              "color": "#00bc88",
+              "colorName": "Mint",
+              "look": {
+                "wear": [
+                  4,
+                  0,
+                  0,
+                  0
+                ],
+                "paint": "#174a34",
+                "labels": [
+                  "Pine",
+                  "Glass",
+                  "Classic",
+                  "None"
+                ]
+              },
+              "p1": 0
+            }
+          ]
+        ],
+        "gridRanked": true
+      }
+    ],
+    "teams": [
+      {
+        "cash": 45859837,
+        "levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prize": 80000,
+        "interest": 899163,
+        "place": 4,
+        "invest": {
+          "enabled": false,
+          "randomized": true,
+          "mode": "focus",
+          "focus": 3
+        },
+        "racePrize": 2500,
+        "cosmetics": {
+          "owned": [
+            "0-2",
+            "2-1",
+            "1-5"
+          ],
+          "wear": [
+            2,
+            5,
+            1,
+            0
+          ]
+        },
+        "walletValue": 500
+      },
+      {
+        "cash": 93822303,
+        "levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prize": 100000,
+        "interest": 1839594,
+        "place": 2,
+        "invest": {
+          "enabled": false,
+          "randomized": true,
+          "mode": "balance",
+          "focus": 3
+        },
+        "racePrize": 1000,
+        "cosmetics": {
+          "owned": [
+            "2-2",
+            "1-3",
+            "0-2",
+            "2-7"
+          ],
+          "wear": [
+            2,
+            3,
+            9,
+            0
+          ]
+        },
+        "walletValue": 2500
+      },
+      {
+        "cash": 51239323,
+        "levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prize": 120000,
+        "interest": 1004595,
+        "place": 1,
+        "invest": {
+          "enabled": false,
+          "randomized": true,
+          "mode": "focus",
+          "focus": 0
+        },
+        "racePrize": 5000
+      },
+      {
+        "cash": 40971876,
+        "levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prize": 30000,
+        "interest": 803341,
+        "place": 10,
+        "invest": {
+          "enabled": false,
+          "randomized": true,
+          "mode": "focus",
+          "focus": 3
+        },
+        "racePrize": 1500,
+        "cosmetics": {
+          "owned": [
+            "1-2",
+            "2-3",
+            "0-3",
+            "2-6",
+            "0-4"
+          ],
+          "wear": [
+            4,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "cash": 0,
+        "levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prize": 40000,
+        "interest": 85890,
+        "place": 8,
+        "invest": {
+          "enabled": false,
+          "randomized": true,
+          "mode": "focus",
+          "focus": 0
+        },
+        "racePrize": 2000,
+        "parent": 1
+      },
+      {
+        "cash": 45704717,
+        "levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prize": 70000,
+        "interest": 896163,
+        "place": 5,
+        "invest": {
+          "enabled": false,
+          "randomized": true,
+          "mode": "focus",
+          "focus": 1
+        },
+        "racePrize": 400,
+        "cosmetics": {
+          "owned": [
+            "3-3",
+            "0-6",
+            "1-1",
+            "0-2",
+            "0-1",
+            "1-4",
+            "1-3",
+            "2-2",
+            "3-2"
+          ],
+          "wear": [
+            1,
+            0,
+            0,
+            3
+          ]
+        },
+        "walletValue": 5000
+      },
+      {
+        "cash": 0,
+        "levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prize": 90000,
+        "interest": 1933,
+        "place": 3,
+        "invest": {
+          "enabled": false,
+          "randomized": true,
+          "mode": "balance",
+          "focus": 3
+        },
+        "racePrize": 300,
+        "cosmetics": {
+          "owned": [
+            "1-3",
+            "2-7",
+            "1-1"
+          ],
+          "wear": [
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "walletValue": 1000,
+        "parent": 7
+      },
+      {
+        "cash": 92442946,
+        "levels": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "prize": 60000,
+        "interest": 1812513,
+        "place": 6,
+        "invest": {
+          "enabled": false,
+          "randomized": true,
+          "mode": "balance",
+          "focus": 3
+        },
+        "racePrize": 500,
+        "cosmetics": {
+          "owned": [
+            "1-3"
+          ],
+          "wear": [
+            0,
+            3,
+            0,
+            0
+          ]
+        },
+        "walletValue": 1500
+      },
+      {
+        "cash": 0,
+        "prize": 35000,
+        "interest": 12629,
+        "place": 9,
+        "racePrize": 4000,
+        "parent": 7,
+        "cosmetics": {
+          "owned": [
+            "1-3",
+            "0-1"
+          ],
+          "wear": [
+            1,
+            3,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "cash": 460852,
+        "prize": 50000,
+        "interest": 8974,
+        "place": 7,
+        "racePrize": 3200,
+        "cosmetics": {
+          "owned": [
+            "1-1",
+            "0-4"
+          ],
+          "wear": [
+            4,
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "format": "pairs",
+    "pairs": [
+      [
+        8,
+        7
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        0,
+        9
+      ]
+    ],
+    "individualMarbles": null,
+    "lastFormat": "individual",
+    "lastTeamPairs": [
+      [
+        5,
+        7
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "lastIndividualMarbles": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      6,
+      9,
+      8
+    ],
+    "recorded": false,
+    "races": [
+      {
+        "layout": 0,
+        "biome": 5,
+        "destroyer": false,
+        "topSpeed": {
+          "id": 5,
+          "speed": 48.27463680389246
+        },
+        "order": [
+          {
+            "id": 2,
+            "finish": 79.52784615548876,
+            "payout": 5000
+          },
+          {
+            "id": 8,
+            "finish": 81.75747889894485,
+            "payout": 4000
+          },
+          {
+            "id": 9,
+            "finish": 83.38919847310802,
+            "payout": 3200
+          },
+          {
+            "id": 0,
+            "finish": 84.76636169257415,
+            "payout": 2500
+          },
+          {
+            "id": 4,
+            "finish": 85.5213328086552,
+            "payout": 2000
+          },
+          {
+            "id": 3,
+            "finish": 91.85239717101285,
+            "payout": 1500
+          },
+          {
+            "id": 1,
+            "finish": 92.30134452073989,
+            "payout": 1000
+          },
+          {
+            "id": 7,
+            "finish": 93.17335050512513,
+            "payout": 500
+          },
+          {
+            "id": 5,
+            "finish": 93.73538392459776,
+            "payout": 400
+          },
+          {
+            "id": 6,
+            "finish": 94.39542118735261,
+            "payout": 300
+          }
+        ],
+        "paid": true
+      }
+    ],
+    "roster": [
+      [
+        4,
+        "Wonka"
+      ],
+      [
+        7,
+        "FrostBT"
+      ],
+      [
+        6,
+        "Pink"
+      ],
+      [
+        5,
+        "Amazon"
+      ],
+      [
+        2,
+        "Sony"
+      ],
+      [
+        3,
+        "Aston Martin"
+      ],
+      [
+        1,
+        "Pepsi Co."
+      ],
+      [
+        0,
+        "Malboro"
+      ],
+      [
+        9,
+        "Matte Black"
+      ],
+      [
+        8,
+        "Snow"
+      ]
+    ],
+    "pending": {
+      "seed": 1024463331,
+      "first": 4,
+      "longStart": true,
+      "destroyerRoll": false
+    },
+    "results": false,
+    "news": {
+      "round": 2,
+      "stories": [
+        {
+          "marble": 2,
+          "kind": "advantage",
+          "headline": 0,
+          "round": 1,
+          "duration": 1,
+          "confirmed": false
+        },
+        {
+          "marble": 0,
+          "kind": "advantage",
+          "headline": 1,
+          "round": 2,
+          "duration": 2,
+          "confirmed": false
+        }
+      ],
+      "active": [
+        {
+          "marble": 6,
+          "kind": "advantage",
+          "headline": 2,
+          "round": 8,
+          "duration": 1,
+          "confirmed": true,
+          "start": 1
+        },
+        {
+          "marble": 4,
+          "kind": "disadvantage",
+          "headline": 8,
+          "round": 7,
+          "duration": 1,
+          "confirmed": true,
+          "start": 1
+        }
+      ],
+      "queued": []
+    },
+    "bettors": [
+      {
+        "name": "Dom",
+        "balance": 1
+      },
+      {
+        "name": "Ben",
+        "balance": 1
+      }
+    ],
+    "audio": {
+      "music": 42,
+      "effects": 48,
+      "mute": false
+    },
+    "teamDraft": [
+      8,
+      7,
+      1,
+      4,
+      6,
+      2,
+      3,
+      5,
+      0,
+      9
+    ],
+    "formatLocked": true,
+    "betsLocked": true
+  }
+}
